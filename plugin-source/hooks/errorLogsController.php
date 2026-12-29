@@ -114,7 +114,7 @@ class hook476 extends _HOOK_CLASS_
 
 			ksort( $levelOptions );
 
-			$form->add( new \IPS\Helpers\Form\CheckboxSet( 'xlc_error_levels', NULL, FALSE, array(
+			$form->add( new \IPS\Helpers\Form\CheckboxSet( 'xlc_error_levels', array(), FALSE, array(
 				'options' => $levelOptions,
 			), NULL, NULL, NULL, 'xlc_error_levels' ) );
 

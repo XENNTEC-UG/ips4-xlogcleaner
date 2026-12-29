@@ -6,8 +6,8 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.0.9 |
-| Long Version | 10009 |
+| Version | 1.0.10 |
+| Long Version | 10010 |
 | Type | Plugin |
 | Compatibility | IPS4 4.7+ / PHP 8.2+ |
 
